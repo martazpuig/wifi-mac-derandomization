@@ -112,17 +112,11 @@ Each notebook is one step of the pipeline. The folders each step reads and write
 * Prints the results in the notebook and saves plots, summary metrics and per-device accuracies.
 * Input: `Ground_Truth_IFAT/`. Output: `Results/`.
 
-### 6. `app.py` (optional)
-
-* A Streamlit dashboard to compare the results of many scenarios and export them as Excel reports. It is not part of the analysis pipeline.
-* Input: the CSVs in `Results/` (`<scenario>_summary_metrics.csv` and `<scenario>_accuracy_results.csv`). Output: downloaded `.xlsx` reports.
-* See [Results dashboard](#results-dashboard-apppy) for how to run it.
-
 ---
 
 ## Results dashboard (`app.py`)
 
-`app.py` reads the CSVs that `Feature_Importance_and_Clustering.ipynb` saves in `Results/` and shows them side by side, so results from many scenarios can be compared without opening each file.
+`app.py` reads the CSVs that `Feature_Importance_and_Clustering.ipynb` saves in `Results/` and shows them side by side, so results from many scenarios can be compared without opening each file. It can also export them as Excel reports. The dashboard is optional and not part of the analysis pipeline.
 
 **Install and run**
 
