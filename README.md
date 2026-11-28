@@ -3,7 +3,7 @@
 This repository contains the notebooks and the logic used to analyse Wi-Fi Probe Requests for two works:
 
 * **Bachelor's thesis:** "[Breaking Wi-Fi MAC Address Randomisation Security with Machine Learning](https://repositori.upf.edu/items/d88c883a-c8dd-43f4-bef4-ff4ef3e77beb)", published in the e-repository of Universitat Pompeu Fabra (UPF).
-* **Poster paper:** "[Can Machine Learning Break Wi-Fi Privacy? A Study on MAC Address Randomization](https://mswimconf.com/2026/proceedings/mobiwac/0205_1189128.pdf)" by Marta Puig, Costas Michaelides, Lucia Pintor, Boris Bellalta and Francesc Wilhelmi, published in the [MSWiM 2026 proceedings](https://mswimconf.com/2026/proceedings.html) (also available on [arXiv](https://arxiv.org/abs/2606.25788)).
+* **Poster paper:** "[Can Machine Learning Break Wi-Fi Privacy? A Study on MAC Address Randomization](https://mswimconf.com/2026/proceedings/mobiwac/0205_1189128.pdf)" by Marta Puig, Costas Michaelides, Lucia Pintor, Boris Bellalta and Francesc Wilhelmi, published in the [MSWiM 2026 proceedings](https://mswimconf.com/2026/proceedings.html).
 
 The purpose of this repository is to document the analysis pipeline: how Probe Request captures are processed, extended with timing and spatial features, and clustered to test whether devices can still be told apart despite MAC address randomisation.
 
