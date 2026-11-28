@@ -1,0 +1,23 @@
+# System and editor files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Input captures and intermediate data (created when running the pipeline)
+/JSON files/
+/Individual Captures/
+/Simulated RSSI/
+/Ground_Truth/
+/Ground_Truth_IFAT/
+
+# Results
+/Results/
+/papermill_outputs/
+
+# Capture data and reports, wherever they are saved
+*.csv
+*.json
+*.pcap
+*.pcapng
+*.xlsx

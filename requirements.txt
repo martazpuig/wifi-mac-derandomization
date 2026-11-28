@@ -1,0 +1,12 @@
+# Notebooks
+jupyter
+pandas
+numpy
+matplotlib
+scikit-learn
+scipy
+papermill      # optional: repeated runs of Feature_Importance_and_Clustering.ipynb
+
+# Results dashboard (app.py)
+streamlit
+XlsxWriter

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Breaking Wi-Fi MAC Address Randomisation Security with Machine Learning"
+authors:
+  - family-names: Puig
+    given-names: Marta
+preferred-citation:
+  type: conference-paper
+  title: "Can Machine Learning Break Wi-Fi Privacy? A Study on MAC Address Randomization"
+  authors:
+    - family-names: Puig
+      given-names: Marta
+    - family-names: Michaelides
+      given-names: Costas
+    - family-names: Pintor
+      given-names: Lucia
+    - family-names: Bellalta
+      given-names: Boris
+    - family-names: Wilhelmi
+      given-names: Francesc
+  collection-title: "Proceedings of MSWiM 2026"
+  year: 2026
+  url: "https://mswimconf.com/2026/proceedings/mobiwac/0205_1189128.pdf"
+  identifiers:
+    - type: other
+      value: "arXiv:2606.25788"
+license: MIT
